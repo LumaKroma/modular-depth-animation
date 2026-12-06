@@ -2,11 +2,13 @@
 
 [VCC / ALCOM installation page](https://lumakroma.github.io/modular-depth-animation/) | [VPM index.json](https://lumakroma.github.io/modular-depth-animation/index.json)
 
-The published VPM listing uses the unchanged, verified 0.1.0-beta.3.rc.1 ZIP. Enable prerelease packages and add the official VRCFury repository first. Exact dependency versions and migration limitations are documented on the installation page. Older notes stating that no VPM listing exists are historical.
+Current prerelease: [0.1.0-beta.3.rc.2](https://github.com/LumaKroma/modular-depth-animation/releases/tag/v0.1.0-beta.3.rc.2). It fixes SDK validation by marking the setup component editor-only. Existing settings and dependency pins are unchanged. Enable prerelease packages and add the official VRCFury repository first.
 
-Published prerelease: [0.1.0-beta.3.rc.1](https://github.com/LumaKroma/modular-depth-animation/releases/tag/v0.1.0-beta.3.rc.1). Reinstallation verification has passed; the candidate-era pending note below is superseded. See the release notes for exact supported versions, installation and unverified upgrade/runtime limitations.
+Verified in Unity 2022.3.22f1 with VRChat SDK Base / Avatars 3.10.6 and VRCFury 1.1470.0, through a local SDK avatar build. VRCFury 1.1533.0 was also checked separately, but is not selectable with the published dependency pin. VRChat client behavior and in-place updates through the VCC / ALCOM UI were not tested.
 
-## Release candidate: 0.1.0-beta.3.rc.1
+The sections about rc.1 below are historical.
+
+## Previous release candidate: 0.1.0-beta.3.rc.1
 
 Target: Unity 2022.3.22f1, full VRCFury 1.1470.0, VRChat SDK Base / Avatars 3.10.6. Older Fury compatibility is unverified and outside this candidate target. SPS for NDMF and VRCFury Stub are not substitutes. No third-party dependencies are bundled in the distribution ZIP.
 

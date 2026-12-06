@@ -8,7 +8,7 @@ using UnityEngine;
 namespace MDA.SpsDepth {
     [DisallowMultipleComponent]
     [AddComponentMenu("Modular Depth Animation/MDA Fury SPS Depth")]
-    public sealed class SpsDepthRuntimeFullControllerInstaller : MonoBehaviour {
+    public sealed class SpsDepthRuntimeFullControllerInstaller : MonoBehaviour, VRC.SDKBase.IEditorOnly {
         public enum DepthActionType {
             BlendShape,
             AnimationClip,

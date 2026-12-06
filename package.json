@@ -1,6 +1,6 @@
 {
   "name": "com.lumakroma.modular-depth-animation-sps",
-  "version": "0.1.0-beta.3.rc.1",
+  "version": "0.1.0-beta.3.rc.2",
   "displayName": "Modular Depth Animation for SPS",
   "description": "Release candidate targeting VRCFury 1.1470.0 and VRChat Avatars SDK 3.10.6. Full VRCFury build tools required. Older versions unverified.",
   "unity": "2022.3",
