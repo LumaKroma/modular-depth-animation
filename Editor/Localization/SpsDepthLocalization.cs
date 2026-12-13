@@ -60,6 +60,8 @@ namespace MDA.SpsDepth.Editor {
             public const string FarAway = "farAway";
             public const string BlendShapeRenderer = "blendShapeRenderer";
             public const string BlendShapeName = "blendShapeName";
+            public const string BlendShapeUnselected = "blendShapeUnselected";
+            public const string BlendShapeMissing = "blendShapeMissing";
             public const string FarWeight = "farWeight";
             public const string NearWeight = "nearWeight";
             public const string Clip = "clip";

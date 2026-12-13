@@ -893,12 +893,23 @@ namespace MDA.SpsDepth.Editor {
             var names = Enumerable.Range(0, mesh.blendShapeCount)
                 .Select(mesh.GetBlendShapeName)
                 .ToArray();
-            var currentIndex = Mathf.Max(0, System.Array.IndexOf(names, blendShapeNameProperty.stringValue));
+            var savedName = blendShapeNameProperty.stringValue;
+            var currentIndex = System.Array.IndexOf(names, savedName);
+            var hasPlaceholder = currentIndex < 0;
+            if (hasPlaceholder) {
+                var placeholder = string.IsNullOrWhiteSpace(savedName)
+                    ? SpsDepthLocalization.T(SpsDepthLocalization.Key.BlendShapeUnselected)
+                    : string.Format(SpsDepthLocalization.T(SpsDepthLocalization.Key.BlendShapeMissing), savedName);
+                names = new[] { placeholder }.Concat(names).ToArray();
+                currentIndex = 0;
+            }
+
             var rect = EditorGUILayout.GetControlRect();
             rect = EditorGUI.PrefixLabel(rect, SpsDepthLocalization.Content(SpsDepthLocalization.Key.BlendShapeName));
             var nextIndex = EditorGUI.Popup(rect, currentIndex, names);
-
-            blendShapeNameProperty.stringValue = names[nextIndex];
+            if (nextIndex != currentIndex && nextIndex >= (hasPlaceholder ? 1 : 0) && nextIndex < names.Length) {
+                blendShapeNameProperty.stringValue = names[nextIndex];
+            }
         }
     }
 }

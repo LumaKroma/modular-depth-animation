@@ -2,7 +2,7 @@
 
 [VCC / ALCOM installation page](https://lumakroma.github.io/modular-depth-animation/) | [VPM index.json](https://lumakroma.github.io/modular-depth-animation/index.json)
 
-Current prerelease: [0.1.0-beta.3.rc.2](https://github.com/LumaKroma/modular-depth-animation/releases/tag/v0.1.0-beta.3.rc.2). It fixes SDK validation by marking the setup component editor-only. Existing settings and dependency pins are unchanged. Enable prerelease packages and add the official VRCFury repository first.
+Current prerelease: [0.1.0-beta.3.rc.3](https://github.com/LumaKroma/modular-depth-animation/releases/tag/v0.1.0-beta.3.rc.3). Opening a BlendShape action after replacing its mesh no longer overwrites a saved name that is missing from the new mesh. Dependency pins are unchanged. Enable prerelease packages and add the official VRCFury repository first.
 
 Verified in Unity 2022.3.22f1 with VRChat SDK Base / Avatars 3.10.6 and VRCFury 1.1470.0, through a local SDK avatar build. VRCFury 1.1533.0 was also checked separately, but is not selectable with the published dependency pin. VRChat client behavior and in-place updates through the VCC / ALCOM UI were not tested.
 

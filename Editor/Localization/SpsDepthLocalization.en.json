@@ -45,6 +45,8 @@
     { "key": "farAway", "value": "Far away" },
     { "key": "blendShapeRenderer", "value": "Blend Shape Renderer" },
     { "key": "blendShapeName", "value": "Blend Shape Name" },
+    { "key": "blendShapeUnselected", "value": "(Not selected)" },
+    { "key": "blendShapeMissing", "value": "(Missing) {0}" },
     { "key": "farWeight", "value": "Far / Off Weight" },
     { "key": "nearWeight", "value": "Near / On Weight" },
     { "key": "clip", "value": "Clip" },

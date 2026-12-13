@@ -45,6 +45,8 @@
     { "key": "farAway", "value": "遠距離" },
     { "key": "blendShapeRenderer", "value": "Blend Shape Renderer" },
     { "key": "blendShapeName", "value": "Blend Shape Name" },
+    { "key": "blendShapeUnselected", "value": "未選択" },
+    { "key": "blendShapeMissing", "value": "見つかりません: {0}" },
     { "key": "farWeight", "value": "Far / Off ウェイト" },
     { "key": "nearWeight", "value": "Near / On ウェイト" },
     { "key": "clip", "value": "Clip" },
