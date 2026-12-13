@@ -41,6 +41,24 @@
           },
           "url": "https://github.com/LumaKroma/modular-depth-animation/releases/download/v0.1.0-beta.3.rc.2/ModularDepthAnimationForSPS-0.1.0-beta.3.rc.2-vpm.zip",
           "zipSHA256": "7fc33321ba696130526aa06e779994042de5135b1ed540f9a2d818a265da944f"
+        },
+        "0.1.0-beta.3.rc.3": {
+          "name": "com.lumakroma.modular-depth-animation-sps",
+          "version": "0.1.0-beta.3.rc.3",
+          "displayName": "Modular Depth Animation for SPS",
+          "description": "Release candidate targeting VRCFury 1.1470.0 and VRChat Avatars SDK 3.10.6. Full VRCFury build tools required. Older versions unverified.",
+          "unity": "2022.3",
+          "author": {
+            "name": "LumaKroma"
+          },
+          "license": "MIT",
+          "vpmDependencies": {
+            "com.vrcfury.vrcfury": "1.1470.0",
+            "com.vrchat.avatars": "3.10.6",
+            "com.vrchat.base": "3.10.6"
+          },
+          "url": "https://github.com/LumaKroma/modular-depth-animation/releases/download/v0.1.0-beta.3.rc.3/ModularDepthAnimationForSPS-0.1.0-beta.3.rc.3-vpm.zip",
+          "zipSHA256": "077b94593d5b89d8234f4d55f6c18442006a9aab5bb2163796ab2bae6af29b87"
         }
       }
     }

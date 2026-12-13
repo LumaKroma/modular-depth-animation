@@ -7,6 +7,7 @@ BASE = 'https://lumakroma.github.io/modular-depth-animation/'
 RELEASES = {
     '0.1.0-beta.3.rc.1': '463a768daa455b1a867f3fdf0ae2ee162e1406c8156cc7a0e61ab95ffe36161b',
     '0.1.0-beta.3.rc.2': '7fc33321ba696130526aa06e779994042de5135b1ed540f9a2d818a265da944f',
+    '0.1.0-beta.3.rc.3': '077b94593d5b89d8234f4d55f6c18442006a9aab5bb2163796ab2bae6af29b87',
 }
 DEPENDENCIES = {'com.vrcfury.vrcfury': '1.1470.0', 'com.vrchat.avatars': '3.10.6', 'com.vrchat.base': '3.10.6'}
 
